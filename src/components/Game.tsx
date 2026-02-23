@@ -672,6 +672,8 @@ const Game: React.FC = () => {
     });
     ctx.globalAlpha = 1.0;
 
+    // Draw interaction effects
+
     // Draw Enemy Batteries (Dark Towers)
     gameState.current.enemyBatteries.forEach(b => {
       ctx.shadowBlur = 15;
